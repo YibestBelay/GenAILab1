@@ -1,0 +1,9 @@
+Accuracy: 1.0
+
+Confusion Matrix:
+ [[3 0]
+ [0 3]]
+
+Predictions:
+"free prize waiting" → spam
+"team meeting tomorrow" → not spam
